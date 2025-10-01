@@ -1,7 +1,7 @@
 # Chocolate Chip Cookies
 
  ## Ingredients:
- - 1 cup butter
+ - 1.5 cups butter
  - 1 cup sugar
  - 2 eggs
  - 2 tsp vanilla extract
@@ -17,7 +17,7 @@
  4. Gradually add flour, baking soda, and salt; mix until combined.
  5. Stir in chocolate chips.
  6. Drop spoonfuls of dough onto a baking sheet.
- 7. Bake for 10–12 minutes or until golden brown.
+ 7. Bake for 15 minutes or until golden brown.
  8. Let cool before serving.
 
  Source: https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies
